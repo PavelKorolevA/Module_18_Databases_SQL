@@ -1,10 +1,18 @@
 # Модуль 18 · Базы данных и SQL
 
-JDK 21. Откройте проект в IntelliJ IDEA как Gradle-проект.
+JDK 21. Откройте проект в IntelliJ IDEA как Gradle-проект. Для запуска работают отдельные базы H2 в памяти.
 
-- `./gradlew run` создаёт учебные таблицы H2, наполняет их примерами и выводит результаты SQL-запросов.
-- `./gradlew hard` запускает отдельный пример JDBC с try-with-resources.
-- `src/main/resources/sql` содержит схему, данные и семь запросов. Запросы к Album и Artist можно выполнять на соответствующих таблицах Chinook.
-- `src/main/java/easy/questions` и `src/main/java/hard/questions` содержат ответы на вопросы.
+## Easy
 
-Для проверки используются отдельные базы H2 в памяти процесса.
+- [Вопросы по базам данных и разбор связи Employee–Car](src/main/java/easy/questions)
+
+## Middle
+
+- [SQL: схема, данные и семь запросов](src/main/resources/sql)
+- [Создание схемы Employee–Car и вывод запросов через JDBC](src/main/java/middle/task/Main.java). Запуск: `./gradlew run`.
+- Запросы к `Album` и `Artist` можно запустить на соответствующих таблицах Chinook.
+
+## Hard
+
+- [JDBC с try-with-resources](src/main/java/hard/task/Main.java). Запуск: `./gradlew hard`.
+- [Почему ресурсы закрываются и при исключении](src/main/java/hard/questions)
