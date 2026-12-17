@@ -1,0 +1,4 @@
+try-with-resources закрывает ResultSet, Statement и Connection в обратном порядке
+открытия, включая выход по SQLException. Каждый результат закрывается до следующего
+запроса. Если исключения возникли и в теле, и при закрытии, ошибки закрытия доступны
+через getSuppressed(). https://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html

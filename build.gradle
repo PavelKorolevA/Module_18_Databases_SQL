@@ -1,0 +1,26 @@
+plugins {
+    id 'application'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    runtimeOnly 'com.h2database:h2:2.5.252'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+application {
+    mainClass = 'middle.task.Main'
+}
+
+tasks.register('hard', JavaExec) {
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'hard.task.Main'
+}

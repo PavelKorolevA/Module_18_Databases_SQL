@@ -1,0 +1,18 @@
+CREATE TABLE artist (
+    ArtistId INTEGER PRIMARY KEY,
+    Name VARCHAR(100) NOT NULL
+);
+CREATE TABLE album (
+    AlbumId INTEGER PRIMARY KEY,
+    Title VARCHAR(150) NOT NULL,
+    ArtistId INTEGER NOT NULL REFERENCES artist (ArtistId)
+);
+CREATE TABLE car (
+    id INTEGER PRIMARY KEY,
+    mark VARCHAR(50) NOT NULL
+);
+CREATE TABLE employee (
+    id INTEGER PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    id_car INTEGER UNIQUE REFERENCES car (id)
+);
